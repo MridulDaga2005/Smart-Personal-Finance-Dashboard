@@ -23,6 +23,7 @@ An interactive web application built with **Python** and **Streamlit** that help
 
 ## Project Structure
 
+```text
 Smart-Personal-Finance-Dashboard/
 │
 ├── app.py
@@ -31,24 +32,28 @@ Smart-Personal-Finance-Dashboard/
 ├── README.md
 ├── .gitignore
 └── data/
+    └── Personal_Finance_Dataset.csv
+```
 
 ## Installation
 
 Clone the repository
 
-bash
+```bash
 git clone https://github.com/MridulDaga2005/Smart-Personal-Finance-Dashboard.git
-
+```
 
 Install dependencies
 
-bash
+```bash
 pip install -r requirements.txt
+```
 
 Run the application
 
-bash
+```bash
 streamlit run app.py
+```
 
 ## Dataset
 
